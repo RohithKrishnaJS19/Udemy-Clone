@@ -30,6 +30,6 @@ The page recreates the structure of a modern online course platform including a 
 
 This project was created to strengthen my CSS skills and understand how real websites are structured using pure front-end fundamentals.
 
-You can View the website Here :
+You can View the website Here : https://rohithkrishnajs19.github.io/Udemy-Clone/
 
 # Thank you for visiting my webpage
