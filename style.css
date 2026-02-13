@@ -1,0 +1,167 @@
+body{
+  font-family: "Gabarito", sans-serif;
+  font-optical-sizing: auto;
+}
+*{
+  padding:0px;
+  margin:0px;
+}
+.Navbar{
+  padding:10px;
+  display:flex;
+  justify-content:space-between;
+  border-bottom:black solid 1px;
+  gap:10px;
+  align-items: center;
+}
+.Navbar__s1--title{
+  color:rgb(237, 33, 216);
+}
+.Navbar__s2{
+  border:black solid 1px;
+  width:70%;
+  border-radius:20px;
+  padding:10px;
+  display:flex;
+  align-items: center;
+  gap:10px;
+}
+.Navbar__s2--input{
+  width:100%;
+  border:none;
+  font-size:15px;
+}
+.Navbar__s2--input:focus{
+  outline:none;
+}
+.Navbar__s3{
+  display:flex;
+  gap:15px;
+  align-items: center;
+}
+.Category{
+  display: flex;
+  border-bottom: solid black 1px;
+  padding:10px;
+  justify-content: space-around;
+}
+.Category button{
+  padding:10px;
+  background-color:rgb(237, 33, 216);
+  color:white;
+  font-weight:bold;
+  border: none;
+  border-radius: 20px;
+}
+.Category button:hover{
+  transition: 0.5s;
+  color:grey ;
+  background-color: rgb(237, 186, 232);
+}
+.Saleimage{
+  background-image: url(./Udemy-images/Saleimage.png);
+  background-size:cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display:flex;
+  height:60%;
+}
+.Saleimage__suggestion{
+  background-color: white;
+  height: 130px;
+  width:300px;
+  padding:50px;
+  margin:100px;
+}
+.Saleimage__suggestion--button{
+  padding:10px;
+  background-color: cadetblue;
+  color:white;
+  font-weight: bold;
+  margin-top:10px;
+}
+.Saleimage__suggestion--button:hover{
+  background-color: rgb(167, 228, 230);
+  transition: 0.5s;
+  color:grey;
+  padding:15px;
+}
+.Recommended{
+  padding:10px;
+}
+.Recommendedcard img{
+  width:100%;
+  border-radius:20px;
+}
+.Recommendedcard__One,.Recommendedcard__Two,.Recommendedcard__Three,.Recommendedcard__Four{
+  width:300px;
+}
+.Recommendedcard{
+  display:flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top:10px;
+}
+.Topic{
+  padding:10px;
+}
+.Topic__button{
+  display:flex;
+  flex-wrap: wrap;
+  gap:10px;
+}
+.Topic__button p{
+  border:black solid 2px;
+  padding:10px;
+  flex-grow: 1;
+  flex-basis: 25%;
+}
+.Topic__button p:hover{
+  cursor: pointer;
+  background-color:grey;
+}
+.popular__card img{
+  width:100%;
+  border-radius:20px;
+}
+.popular{
+  margin:10px;
+}
+.popular__card{
+  display:flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap:70px;
+}
+.Footer{
+  background-color:black;
+  color:white;
+  margin-top:50px;
+  padding:10px;
+}
+.Footer__S1{
+  display:flex;
+}
+.Footer__S1--one{
+
+  padding:20px;
+}
+.Footer__S1--one p{
+  padding:5px;
+}
+.Footer__S1--two{
+  padding:20px;
+}
+.Footer__S1--two p{
+  padding:5px;
+}
+.Footer__S2{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding:20px;
+}
+.Footer__S1 p:hover{
+  cursor:pointer;
+  color:grey;
+}
